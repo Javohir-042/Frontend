@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+
+.container {
+  max-width: 1032px;
+  width: 100%;
+  padding: 20px;
+  margin: 60px auto;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.wrapper{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  grid-auto-rows: 120px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.wrapper div{
+  background-color: blueviolet;
+  width: 240px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.wrapper div:nth-child(1),
+.wrapper div:nth-child(4),
+.wrapper div:nth-child(7),
+.wrapper div:nth-child(10) {
+  background-color: orange;
+}
+
+
+.wrapper div:nth-child(2),
+.wrapper div:nth-child(5),
+.wrapper div:nth-child(9),
+.wrapper div:nth-child(14) {
+  background-color: rgb(0, 238, 255);
+}
+
+
+.wrapper div:nth-child(3),
+.wrapper div:nth-child(6),
+.wrapper div:nth-child(12) {
+  background-color: rgba(255, 0, 0, 0.808);
+}
+
+.wrapper div:nth-child(8),
+.wrapper div:nth-child(11),
+.wrapper div:nth-child(13) {
+  background-color: rgb(56, 197, 56);
+}
