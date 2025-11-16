@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Workflow Blog</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header__inner">
+          <div class="header__content">
+            <div class="header__logo">
+              <h2 class="header__logo_desc">Workflow</h2>
+            </div>
+            <ul class="header_link">
+              <li class="header__item">OVERVIEW</li>
+              <li class="header__item">HOME</li>
+              <li class="header__item">PAGES <i class="fa-solid fa-chevron-down fa-2xs"></i></li>
+              <li class="header__item">COMPONENTS <i class="fa-solid fa-chevron-down fa-2xs"></i></li>
+              <li class="header__item">TEMPLATE <i class="fa-solid fa-chevron-down fa-2xs"></i></li>
+            </ul>
+          </div>
+
+          <div class="header__search">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input class="header__input" type="text" placeholder="Search..." />
+            </div>
+            <button class="header__btn">Buy Template</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero__content">
+            <div class="hero__main">
+                <div class="hero__inner">
+                    <p class="breadcrumbs">Home → Blog</p>
+                    <h1 class="hero_title">Latest News & Updates</h1>
+                    <div class="hero__btn_group">
+                        <button>All Posts</button>
+                        <button>Design</button>
+                        <button>Marketing</button>
+                        <button>Tutorials</button>
+                    </div>
+                </div>
+
+                <div class="hero__cards">
+                    <div class="hero__card">
+                        <img src="./img/image.png" alt="Person writing in a notebook" />
+                        <span class="card-icon"><i class="fa-solid fa-pencil"></i></span>
+                        <h3 class="hero__card_title">3 Simple Tips For Using Webflow Templates</h3>
+                        <p class="hero__card_desc">Sep 15, 2019 in <span>Marketing</span></p>
+                    </div>
+                    <div class="hero__card">
+                        <img src="./img/image.png" alt="Group meeting" />
+                        <span class="card-icon video-icon"><i class="fa-solid fa-circle-play"></i></span>
+                        <h3 class="hero__card_title">What Makes Flyers Unrivaled</h3>
+                        <p class="hero__card_desc">Aug 27, 2019 in <span>Design</span></p>
+                    </div>
+                    <div class="hero__card">
+                        <img src="./img/image.png" alt="Woman working on a laptop" />
+                        <h3 class="hero__card_title">3 Simple Tips For Using Webflow Templates</h3>
+                        <p class="hero__card_desc">Sep 15, 2019 in <span>Marketing</span></p>
+                    </div>
+                    <div class="hero__card">
+                        <img src="./img/image.png" alt="Desk setup with tablet and camera" />
+                        <h3 class="hero__card_title">3 Simple Tips For Using Webflow Templates</h3>
+                        <p class="hero__card_desc">Sep 15, 2019 in <span>Marketing</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <sidebar class="hero__sidebar">
+                <div class="hero__sidebar_content">
+                    
+                    <h3 class="hero_sidebar_title">Featured Posts</h3>
+
+                    <div class="hero__sidebar_cards">
+                        <div class="hero_sidebar_left">
+                            <p class="hero__sidebar_text">DESIGN</p>
+                            <p class="hero__sidebar_desc">Discover Your Path To Success</p>
+                        </div>
+                        <div class="hero_sidebar_right">
+                            <img src="./img/hero__sightbar_img.png" alt="A person working on laptop">
+                        </div>
+                    </div>
+
+                    <div class="hero__sidebar_cards">
+                        <div class="hero_sidebar_left">
+                            <p class="hero__sidebar_text">MARKETING</p>
+                            <p class="hero__sidebar_desc">How To Write Better Advertising Copy</p>
+                        </div>
+                        <div class="hero_sidebar_right">
+                            <img src="./img/hero__sightbar_img.png" alt="A person sitting on a couch">
+                        </div>
+                    </div>
+
+                    <div class="hero__sidebar_cards no-border">
+                        <div class="hero_sidebar_left">
+                            <p class="hero__sidebar_text">TUTORIALS</p>
+                            <p class="hero__sidebar_desc">Know Yourself Your Inner Power</p>
+                        </div>
+                        <div class="hero_sidebar_right">
+                            <img src="./img/hero__sightbar_img.png" alt="A person meditating">
+                        </div>
+                    </div>
+                    
+                    <div class="hero__sidebar_subscribe">
+                        <p class="subscribe_title">Get new posts to your inbox</p>
+                        <div class="subscribe_form">
+                            <input type="email" placeholder="Your email address">
+                            <button class="subscribe__btn">→</button>
+                        </div>
+                        <small>No Spam. Unsubscribe anytime.</small>
+                    </div>
+
+                    <h3 class="hero_sidebar_title filter-title">Filter by Post Type</h3>
+                    
+                </div>
+            </sidebar>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
