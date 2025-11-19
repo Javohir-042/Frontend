@@ -1,0 +1,21 @@
+table {
+  @include table-style;
+
+  
+
+  th, td {
+    padding: $padding;
+    border: 1px solid #999;
+    font-size: px-to-rem(15);
+  }
+
+  th {
+    background: $primary;
+    color: white;
+    @include center-text;
+  }
+
+  tr:nth-child(even) {
+    background: $secondary;
+  }
+}

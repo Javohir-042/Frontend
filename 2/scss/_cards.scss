@@ -1,0 +1,28 @@
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: px-to-rem(12);
+  justify-content: center;
+}
+
+.card {
+  @include card-style;
+  flex: 1 1 px-to-rem(300);
+  max-width: px-to-rem(350);
+
+  h3, h4 {
+    margin-bottom: px-to-rem(8);
+    color: #3498db;
+  }
+
+  p, small {
+    margin-bottom: px-to-rem(4);
+    color: #333;
+    word-wrap: break-word;
+  }
+
+  .section-title {
+    font-weight: bold;
+    margin-top: px-to-rem(8);
+  }
+}

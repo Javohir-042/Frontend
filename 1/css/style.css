@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  color: #222;
+}
+
+h1 {
+  color: #4a90e2;
+  margin-bottom: 1.25rem;
+  font-size: 1.75rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+}
+table th, table td {
+  padding: 10px;
+  border: 1px solid #999;
+  font-size: 0.9375rem;
+}
+table th {
+  background: #4a90e2;
+  color: white;
+  text-align: center;
+}
+table tr:nth-child(even) {
+  background: #f3f3f3;
+}
+
+/*# sourceMappingURL=style.css.map */

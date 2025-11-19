@@ -1,0 +1,9 @@
+@mixin table-style {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+}
+
+@mixin center-text {
+  text-align: center;
+}

@@ -1,0 +1,45 @@
+@function px-to-rem($px, $base:16){ @return ($px / $base) * 1rem; }
+
+@mixin card-style {
+  background: #f1f1f1;
+  padding: px-to-rem(16);
+  border-radius: px-to-rem(8);
+  box-shadow: 0 px-to-rem(4) px-to-rem(8) rgba(0,0,0,0.1);
+  margin: px-to-rem(8);
+  transition: transform 0.3s, box-shadow 0.3s;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 px-to-rem(8) px-to-rem(16) rgba(0,0,0,0.2);
+  }
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  padding: px-to-rem(32);
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #3498db;
+  margin-bottom: px-to-rem(16);
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: px-to-rem(12);
+  justify-content: center;
+}
+
+.card {
+  @include card-style;
+  flex: 1 1 px-to-rem(300);
+  max-width: px-to-rem(350);
+
+  h3,h4 { margin-bottom: px-to-rem(8); color: #3498db; }
+  p, small { margin-bottom: px-to-rem(4); color: #333; }
+  .section-title { font-weight: bold; margin-top: px-to-rem(8); }
+}
